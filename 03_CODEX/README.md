@@ -1,0 +1,17 @@
+# Codex · Cálculos y comprobaciones
+
+Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna «Pruebas» cuenta métodos de prueba definidos en el código al 22 de diciembre de 2026. El resultado de una ejecución requiere su propio registro.
+
+| Ensayo | Cálculo | Datos | Pruebas |
+| --- | --- | --- | --- |
+| 001 | [Enumeración en la bitácora](../Bitacora_de_investigacion.md) | Tabla incluida en la entrada 001 | [5 pruebas](../pruebas/test_ensayo_001.py) |
+| 002 | [Polarización y control exterior](../ensayos/002/README.md) | Censo de 625 matrices en el informe | [6 pruebas](../pruebas/test_ensayo_002.py) |
+| 003 | [Umbrales de ruido](../ensayos/003/calculo.py) | [Vértices](../ensayos/003/vertices.csv) | [6 pruebas](../pruebas/test_ensayo_003.py) |
+| 004 | [Geometría de cuatro ejes](../ensayos/004/calculo.py) | [Comparación de diseños](../ensayos/004/datos.csv) | [6 pruebas](../pruebas/test_ensayo_004.py) |
+| 005 | [Incertidumbre en la semitraza](../ensayos/005/calculo.py) | [Casos de control](../ensayos/005/datos.csv) | [7 pruebas](../pruebas/test_ensayo_005.py) |
+
+## Alcance de la revisión documental
+
+La [versión de referencia](https://github.com/stevencabascango/Investigacion-Codex/tree/0c08819fc01c0c259c4229df8e7106bea7ce23bd) contiene cinco archivos de prueba con 30 métodos en total. Los cálculos de ejemplos y los argumentos de validez general se consultan por separado. El índice conserva los nombres y rutas que utiliza cada ensayo.
+
+[Bitácora](../Bitacora_de_investigacion.md) · [Resultados compartidos](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)

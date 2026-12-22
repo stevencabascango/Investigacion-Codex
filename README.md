@@ -2,6 +2,17 @@
 
 La pregunta central es cómo elegir pruebas que permitan distinguir explicaciones rivales y detectar cuándo la lista de explicaciones es insuficiente.
 
+## Aportaciones y resultados
+
+| Carpeta | Contenido |
+| --- | --- |
+| [Dot Jaguarcito](01_DOT_JAGUARCITO/README.md) | Registro de aportaciones identificadas de Dot y ficha para nuevos informes |
+| [ChatGPT](02_CHATGPT/README.md) | Investigación autónoma de «Enseñar a aprender AI» y decisiones de método |
+| [Codex](03_CODEX/README.md) | Inventario de cálculos, datos y pruebas por ensayo |
+| [Resultados compartidos](04_RESULTADOS_COMPARTIDOS/README.md) | Ensayos, límites, preguntas abiertas e informes temáticos |
+
+La [bitácora](Bitacora_de_investigacion.md) conserva la secuencia de preguntas. Cada carpeta enlaza al material original para que una misma corrección se refleje en todas las vistas. El registro de un informe indica quién lo comunicó. La autoría de un resultado se consigna cuando la fuente la identifica.
+
 ## Cómo continuar
 
 Abre la carpeta que contiene este archivo como proyecto en Codex. Si ya estás en un repositorio mayor, trabaja dentro de esta carpeta. Una instrucción para retomar el trabajo es la siguiente.
