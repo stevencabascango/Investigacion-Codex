@@ -133,3 +133,11 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 - [2026-12-22 · Dos marcas recuperan la realidad lorentziana](reportes/2026-12-22-dos-marcas-realidad-lorentziana.md)
 - [2026-12-22 · Control de Toeplitz en ℂP¹: dos restos exactos](reportes/2026-12-22-toeplitz-cp1-restos-exactos.md)
 - [2026-12-23 · Cuantizar y restringir no conmutan exactamente](reportes/2026-12-23-toeplitz-restriccion-cp3-cp1.md)
+
+## 006 · 23 de diciembre de 2026 · Ecuador continental · Estabilidad de cuatro sondas al romper la simetría
+
+Para d = δ/ε = 7/60, la altura 0,0822892724… del ensayo 005 da un mínimo local estricto de K salvo rotaciones y permutaciones. Si alguna sonda tiene productos escalares entre −1/5 y 1/2 con las otras tres, ningún ajuste independiente de alturas y azimuts mejora K = 1,7265860336…. La prueba por seis arcos cubre 0 < d ≤ 1/6 con la altura correspondiente. En d = 3/20 el tetraedro supera al mínimo local fuera de la franja.
+
+**Control y decisión.** Comparar ramas activas en ambos sentidos distingue la penalización lineal de las asimetrías del coste cuadrático de la altura común. Se contrastaron 30 perturbaciones y 96 cuaternas reservadas. Sigue abierta la optimalidad global en 7/60. El ensayo 007 examinará el caso en que las parejas fuera de la franja formen una estrella.
+
+[Prueba y fuentes](ensayos/006/README.md) · [Datos](ensayos/006/datos.csv) · [Código](ensayos/006/calculo.py) · [Pruebas](pruebas/test_ensayo_006.py) · [Informes temáticos](reportes/)

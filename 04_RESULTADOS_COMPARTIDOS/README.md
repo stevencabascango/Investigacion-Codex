@@ -11,10 +11,13 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [003](../ensayos/003/README.md) | Cuatro sondas fijas con error acotado | Con traza desconocida, el tetraedro exige $\gamma>4\varepsilon$ y la polarización normalizada exige $\gamma>(2+4\sqrt{2})\varepsilon$. Con traza exacta $T\ge 2\gamma$, esos dos diseños empatan. |
 | [004](../ensayos/004/README.md) | Traza exacta $T\ge 2\gamma$ | Un polo y tres ejes ecuatoriales separados 60° mejoran el umbral a $\gamma>2\sqrt{7/3}\,\varepsilon$. |
 | [005](../ensayos/005/README.md) | Semitraza con error máximo $\delta$ | El ensayo identifica la altura óptima de tres sondas equiespaciadas que acompañan a un polo para $0\le\delta/\varepsilon\le 1/6$. La optimalidad global sigue abierta. |
+| [006](../ensayos/006/README.md) | Alturas y azimuts independientes | El mínimo es estricto salvo simetrías para un polo con las otras alturas en [−1/5, 1/2]. A razón 3/20 lo supera el tetraedro fuera de esa franja. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
-**006 · Propuesta.** Estudiar la estabilidad local del diseño del [ensayo 005](../ensayos/005/README.md) al variar alturas y azimuts de forma independiente con $\delta/\varepsilon=7/60$.
+**007 · Propuesta.** En 7/60, estudiar los diseños cuyas parejas fuera de la franja forman una estrella.
+
+[Informes temáticos de diciembre](../reportes/)
 
 ## Twistores y Calabi–Yau
 

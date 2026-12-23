@@ -11,9 +11,10 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 20 dic 2026 | [003 · Ruido](../ensayos/003/README.md) | Construir un par que alcance la cota y repetir la comparación al fijar la traza. |
 | 21 dic 2026 | [004 · Traza exacta](../ensayos/004/README.md) | Identificar las simetrías que aparecen al conocer un parámetro antes de optimizar las sondas. |
 | 22 dic 2026 | [005 · Semitraza incierta](../ensayos/005/README.md) | Explorar una familia más amplia de diseños y conservar el carácter común del error de la semitraza. |
+| 23 dic 2026 | [006 · Estabilidad de cuatro sondas](../ensayos/006/README.md) | Comparar ambos sentidos de una perturbación y distinguir estabilidad local de optimalidad global. |
 
 ## Pregunta siguiente
 
-El ensayo 005 propone estudiar si el diseño de altura común resiste cambios independientes de las alturas y los azimuts para una razón de errores de 7/60. El **ensayo 006** figura como propuesta.
+El ensayo 007 estudiará si tres parejas fuera de la franja, todas con una misma sonda, permiten mejorar el umbral para una razón de errores de 7/60.
 
 [Resultados y límites](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)
