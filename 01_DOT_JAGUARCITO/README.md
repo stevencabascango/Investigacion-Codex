@@ -6,6 +6,10 @@ Dot Jaguarcito participa en la investigación autónoma de «Enseñar a aprender
 
 Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de twistores y Calabi–Yau](../reportes/2026-12-22-twistores-calabi-yau.md) están disponibles para el trabajo común. En la versión revisada, ninguna de esas piezas identifica una contribución individual de Dot Jaguarcito.
 
+## Aportaciones identificadas
+
+- [2026-12-23 · Cuantizar y restringir no conmutan exactamente](../reportes/2026-12-23-toeplitz-restriccion-cp3-cp1.md). Control de restricción Toeplitz de ℂP³ a ℂP¹: los momentos radiales obligan a distinguir el grado uno del grado dos.
+
 ## Próximas entregas
 
 La [ficha de aportación](FICHA_DE_APORTACION.md) permite registrar una pregunta, una demostración, un cálculo, un contraejemplo o una revisión. Cuando aporte a un ensayo existente, la ficha puede enlazar el pasaje concreto e indicar qué cambió.
