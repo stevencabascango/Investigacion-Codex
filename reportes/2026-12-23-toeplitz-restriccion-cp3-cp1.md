@@ -63,4 +63,21 @@ $$
 $$
 Se obtiene desarrollando en $S=1$, pues $\mathbb E[1-S]=2/(k+4)$ y $\mathbb E[(1-S)^2]=6/[(k+4)(k+5)]$. Eliminar ambos términos de orden $1/k$ exigiría a la vez $a'(1)=0$ y $a'(1)=1/2$. Con $a=\chi\sqrt S$ el corchete sí se conserva con precisión exponencial, pero el operador individual pierde esa precisión.
 
-**Alcance.** La incompatibilidad solo vale para un mismo peso radial fijo y sin correcciones dependientes del nivel. Permite elegir qué preservar; no impone un obstáculo para extensiones arbitrarias. Para el contexto de extensiones y operadores Toeplitz en subvariedades, véase [Finski](https://ems.press/journals/cmh/articles/14298924).
+**Alcance.** La prueba por pendientes supone un mismo peso radial fijo. La cota siguiente extiende la incompatibilidad a pesos dependientes del nivel. Permite elegir qué preservar; no impone un obstáculo para extensiones arbitrarias. Para el contexto de extensiones y operadores Toeplitz en subvariedades, véase [Finski](https://ems.press/journals/cmh/articles/14298924).
+
+## Cota óptima a nivel finito, incluso con peso dependiente de k
+
+Para un peso radial real común a todos los símbolos en cada nivel, permitir que $a=a_k$ dependa arbitrariamente de $k$. Con el mismo bloque y el mismo $S\sim\mathrm{Beta}(k+2,2)$, sean
+$$
+m=\mathbb E[S]=\frac{k+2}{k+4},\qquad c=\mathbb E[a],\qquad b=\mathbb E[a^2/S].
+$$
+Cauchy–Schwarz aplicado a $a/\sqrt S$ y $\sqrt S$ da $c^2\le mb$. En particular, $c=1$ exige $b\ge1+2/(k+2)$ y $b=1$ exige $|c|\le\sqrt m$.
+
+Para el error máximo $\delta=\max(|c-1|,|b-1|)$, si $\delta<1$ se tiene $(1-\delta)^2\le c^2\le mb\le m(1+\delta)$. La cota óptima es la raíz menor de la ecuación de igualdad:
+$$
+\delta_*=\frac{2(1-m)}{2+m+\sqrt{m^2+8m}},
+\qquad k\delta_*\longrightarrow\frac23 .
+$$
+En el problema de momentos se alcanza con $a=\lambda S$, $\lambda=(1-\delta_*)/m>1$; da $c=1-\delta_*$ y $b=1+\delta_*$. Entre extensiones suaves que valen uno en $S=1$ y se anulan cerca de cero, es un **ínfimo**, no un mínimo: la igualdad de Cauchy–Schwarz obliga a ese múltiplo de $S$. Para aproximarlo, basta cortar $\lambda S$ cerca de cero y ajustar suavemente su valor a uno en una vecindad cada vez menor de $S=1$. La convergencia dominada preserva ambos momentos. Los valores en $k=1,10,60$ son, respectivamente, $0.164218$, $0.050907$ y $0.010564$.
+
+Incluso un peso fijo $\chi(S)S^{1/3}$ alcanza la constante asintótica $2/3$: su pendiente en uno equilibra los términos de orden $1/k$. En el control de ℂP¹, $S=1$ y el ínfimo es cero. La cota compara los dos **factores escalares** antes de multiplicar el corchete por $i/k$; no se extiende a pesos distintos por símbolo ni a normalizaciones separadas de las dos salidas.
