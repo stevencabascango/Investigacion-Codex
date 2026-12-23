@@ -39,3 +39,28 @@ $$
 La diferencia $b-a^2$ es exactamente la varianza de $S$, positiva si $d>2$. Por ejemplo, en ℂP³ con $k=1$, $a=3/5$, $b=2/5$ y $b-a^2=1/25$; en ℂP¹ se tiene $a=b=1$. Se comprobaron los numeradores y máximos por aritmética entera en 8 550 índices de monomios, con $2\le d\le5$ y $1\le k\le12$. La prueba no depende de ese barrido.
 
 **Límite y aprendizaje.** El contraejemplo corresponde a esta extensión suave, esta identificación de bases y una corrección escalar del generador. No descarta otras extensiones ni cuantiza una órbita lorentziana no compacta. Como siguiente prueba, conviene comprobar si los momentos de $S$ permiten una corrección por grado para símbolos homogéneos, y qué ocurre cuando se mezclan grados.
+
+## Ampliación del 23 de diciembre: dos extensiones, dos pruebas
+
+La discrepancia polinómica anterior no es inevitable para los operadores. En ℂP³, escribir $q=[z_0:z_1]$ y extender un símbolo arbitrario de la recta por $E(g)=\chi(S)g(q)$, con $0\le\chi\le1$, nula cerca de $S=0$ e igual a uno para $S\ge s_0$, donde $0<s_0<1$ es fijo. La rotación de las coordenadas complementarias conserva el bloque de la recta. En cada entrada de matriz de ese bloque, el producto de monomios aporta $S^k$ y las variables $S$ y $q$ se separan. Por tanto, la compresión es exactamente $\mathbb E[\chi]T_g$ y la de $T_{E(g)E(h)}$ es $\mathbb E[\chi^2]T_{gh}$; el producto de las dos compresiones es $\mathbb E[\chi]^2T_gT_h$.
+
+Aquí $S\sim\mathrm{Beta}(k+2,2)$. Para operadores individuales y símbolos producto, el error se acota por la norma suprema del símbolo multiplicada por
+$$
+p_k=\Pr(S\le s_0)=s_0^{k+2}\bigl[k+3-(k+2)s_0\bigr].
+$$
+Para el producto de las compresiones, la cota es $2p_k\|g\|_\infty\|h\|_\infty$. Por ejemplo, para $s_0=3/4$, $p_{30}\simeq9.04\times10^{-4}$ y $p_{60}\simeq2.96\times10^{-7}$. Esto compara los correspondientes operadores de la recta; no elimina su propio resto de producto.
+
+El corchete es otra prueba. El normado del par genera su rotación de fase, que deja $q$ fijo; tras reducción simpléctica el corchete de dos funciones de $q$ lleva el factor $S^{-1}$, por su grado $-2$ bajo dilatación real del par. En consecuencia
+$$
+\{E(g),E(h)\}=\frac{\chi(S)^2}{S}\{g,h\}(q).
+$$
+La compresión de su Toeplitz multiplica el corchete cuantizado de la recta por $\mathbb E[\chi^2/S]$. Como $\mathbb E[S^{-1}]=(k+3)/(k+1)$ y el corte solo quita la cola inferior de una $\mathrm{Beta}(k+1,2)$ con ese prefactor, queda un defecto de normalización $2/(k+1)+O(k s_0^{k+1})$. Este es un defecto en el **corchete cuantizado sin el prefactor** $i/k$.
+
+Para cualquier peso radial fijo $a$ de este tipo, normalizado por $a(1)=1$, los factores de operador y corchete son, respectivamente,
+$$
+\mathbb E[a]=1-\frac{2a'(1)}{k}+O(k^{-2}),\qquad
+\mathbb E[a^2/S]=1-\frac{2(2a'(1)-1)}{k}+O(k^{-2}).
+$$
+Se obtiene desarrollando en $S=1$, pues $\mathbb E[1-S]=2/(k+4)$ y $\mathbb E[(1-S)^2]=6/[(k+4)(k+5)]$. Eliminar ambos términos de orden $1/k$ exigiría a la vez $a'(1)=0$ y $a'(1)=1/2$. Con $a=\chi\sqrt S$ el corchete sí se conserva con precisión exponencial, pero el operador individual pierde esa precisión.
+
+**Alcance.** La incompatibilidad solo vale para un mismo peso radial fijo y sin correcciones dependientes del nivel. Permite elegir qué preservar; no impone un obstáculo para extensiones arbitrarias. Para el contexto de extensiones y operadores Toeplitz en subvariedades, véase [Finski](https://ems.press/journals/cmh/articles/14298924).
