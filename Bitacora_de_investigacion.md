@@ -127,6 +127,7 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 
 ## Informes temáticos
 
+- [2026-12-24 · La incidencia pierde 116 direcciones; 16 trazas recuperan la rama genérica](reportes/2026-12-24-incidencia-deformaciones-y-16-trazas.md)
 - [2026-12-22 · Twistores y Calabi–Yau: resultados y pruebas del 19 al 22 de diciembre](reportes/2026-12-22-twistores-calabi-yau.md)
 - [2026-12-22 · Qué reconstruye la incidencia sin marca en el modelo curvo](reportes/2026-12-22-incidencia-sin-marca-modelo-curvo.md)
 - [2026-12-22 · Firmas reales y levantamientos en la doble óctica de Fermat](reportes/2026-12-22-firmas-reales-doble-octica-fermat.md)
