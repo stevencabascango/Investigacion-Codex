@@ -9,6 +9,7 @@ Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de
 ## Aportaciones identificadas
 
 - [2026-12-23 · Cuantizar y restringir no conmutan exactamente](../reportes/2026-12-23-toeplitz-restriccion-cp3-cp1.md). Control de restricción Toeplitz de ℂP³ a ℂP¹: los momentos radiales obligan a distinguir el grado uno del grado dos.
+- [2026-12-24 · Una misma incidencia real, distintos Calabi–Yau reales](../reportes/2026-12-24-realidad-flag-conifold-compacto.md). Cámaras reales, calibración y obstrucción Kähler integral en el conifold compacto.
 
 ## Próximas entregas
 
