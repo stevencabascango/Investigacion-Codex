@@ -133,6 +133,7 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 - [2026-12-22 · Dos marcas recuperan la realidad lorentziana](reportes/2026-12-22-dos-marcas-realidad-lorentziana.md)
 - [2026-12-22 · Control de Toeplitz en ℂP¹: dos restos exactos](reportes/2026-12-22-toeplitz-cp1-restos-exactos.md)
 - [2026-12-23 · Cuantizar y restringir no conmutan exactamente](reportes/2026-12-23-toeplitz-restriccion-cp3-cp1.md)
+- [2026-12-24 · Una misma incidencia real, distintos Calabi–Yau reales](reportes/2026-12-24-realidad-flag-conifold-compacto.md)
 
 ## 006 · 23 de diciembre de 2026 · Ecuador continental · Estabilidad de cuatro sondas al romper la simetría
 
