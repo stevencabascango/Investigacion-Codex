@@ -12,10 +12,11 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [004](../ensayos/004/README.md) | Traza exacta $T\ge 2\gamma$ | Un polo y tres ejes ecuatoriales separados 60° mejoran el umbral a $\gamma>2\sqrt{7/3}\,\varepsilon$. |
 | [005](../ensayos/005/README.md) | Semitraza con error máximo $\delta$ | El ensayo identifica la altura óptima de tres sondas equiespaciadas que acompañan a un polo para $0\le\delta/\varepsilon\le 1/6$. La optimalidad global sigue abierta. |
 | [006](../ensayos/006/README.md) | Alturas y azimuts independientes | El mínimo es estricto salvo simetrías para un polo con las otras alturas en [−1/5, 1/2]. A razón 3/20 lo supera el tetraedro fuera de esa franja. |
+| [007](../ensayos/007/README.md) | Parejas fuera de la franja en 7/60 | Una mejora estricta requiere un grafo sin aislados y con al menos un ciclo. Quedan 22 patrones etiquetados. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
-**007 · Propuesta.** En 7/60, estudiar los diseños cuyas parejas fuera de la franja forman una estrella.
+**008 · Propuesta.** Estudiar el ciclo de cuatro sin diagonales mediante las restricciones sobre los dos emparejamientos opuestos.
 
 [Informes temáticos de diciembre](../reportes/)
 

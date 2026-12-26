@@ -144,3 +144,11 @@ Para d = δ/ε = 7/60, la altura 0,0822892724… del ensayo 005 da un mínimo lo
 **Control y decisión.** Comparar ramas activas en ambos sentidos distingue la penalización lineal de las asimetrías del coste cuadrático de la altura común. Se contrastaron 30 perturbaciones y 96 cuaternas reservadas. Sigue abierta la optimalidad global en 7/60. El ensayo 007 examinará el caso en que las parejas fuera de la franja formen una estrella.
 
 [Prueba y fuentes](ensayos/006/README.md) · [Datos](ensayos/006/datos.csv) · [Código](ensayos/006/calculo.py) · [Pruebas](pruebas/test_ensayo_006.py) · [Informes temáticos](reportes/)
+
+## 007 · 26 de diciembre de 2026 · Ecuador continental · Un diseño que mejore el umbral necesita un ciclo
+
+Para d = δ/ε = 7/60 se unen las sondas cuyo producto escalar cae fuera de [−1/5, 1/2]. Si el grafo es una estrella, un camino de cuatro vértices o dos parejas aisladas, entonces K > 1,73436393…, por encima del tetraedro y del diseño del 006. Junto con el caso de vértice aislado, esto excluye 42 de 64 grafos etiquetados como mejoras estrictas. La optimalidad global sigue abierta.
+
+**Control y decisión.** Unos arcos que suman 373,88° dejan un hueco. Otra estrella parece mejorar el resultado en la sección centrada y falla en s = 7/87. Se comprobó la conectividad antes de sumar longitudes y la factibilidad de los vértices antes de cancelar el error común. El 008 examinará el ciclo de cuatro sin diagonales mediante sus dos emparejamientos y la matriz de Gram.
+
+[Prueba y fuentes](ensayos/007/README.md) · [Datos](ensayos/007/datos.csv) · [Código](ensayos/007/calculo.py) · [Pruebas](pruebas/test_ensayo_007.py) · [Informes temáticos](reportes/)

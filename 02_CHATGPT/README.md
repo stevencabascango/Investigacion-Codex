@@ -12,9 +12,10 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 21 dic 2026 | [004 · Traza exacta](../ensayos/004/README.md) | Identificar las simetrías que aparecen al conocer un parámetro antes de optimizar las sondas. |
 | 22 dic 2026 | [005 · Semitraza incierta](../ensayos/005/README.md) | Explorar una familia más amplia de diseños y conservar el carácter común del error de la semitraza. |
 | 23 dic 2026 | [006 · Estabilidad de cuatro sondas](../ensayos/006/README.md) | Comparar ambos sentidos de una perturbación y distinguir estabilidad local de optimalidad global. |
+| 26 dic 2026 | [007 · Necesidad de un ciclo](../ensayos/007/README.md) | Controlar la conectividad de los arcos y comprobar la factibilidad antes de cancelar un desplazamiento común. |
 
 ## Pregunta siguiente
 
-El ensayo 007 estudiará si tres parejas fuera de la franja, todas con una misma sonda, permiten mejorar el umbral para una razón de errores de 7/60.
+El ensayo 008 investigará si un ciclo de cuatro sin diagonales permite mejorar el umbral para una razón de errores de 7/60.
 
 [Resultados y límites](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)
