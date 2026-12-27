@@ -1,6 +1,6 @@
 # Codex · Cálculos y comprobaciones
 
-Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna «Pruebas» cuenta métodos de prueba definidos en el código al 26 de diciembre de 2026. El resultado de una ejecución requiere su propio registro.
+Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna «Pruebas» cuenta métodos de prueba definidos en el código al 27 de diciembre de 2026. El resultado de una ejecución requiere su propio registro.
 
 | Ensayo | Cálculo | Datos | Pruebas |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna
 | 005 | [Incertidumbre en la semitraza](../ensayos/005/calculo.py) | [Casos de control](../ensayos/005/datos.csv) | [7 pruebas](../pruebas/test_ensayo_005.py) |
 | 006 | [Estabilidad y arcos](../ensayos/006/calculo.py) | [Variaciones](../ensayos/006/datos.csv) | [7 pruebas](../pruebas/test_ensayo_006.py) |
 | 007 | [Bosques y secciones desplazadas](../ensayos/007/calculo.py) | [Controles y grafos](../ensayos/007/datos.csv) | [7 pruebas](../pruebas/test_ensayo_007.py) |
+| 008 | [Vértices por secciones](../ensayos/008/calculo.py) | [Testigos racionales](../ensayos/008/datos.csv) | [8 pruebas](../pruebas/test_ensayo_008.py) |
 
 ## Alcance de la revisión documental
 

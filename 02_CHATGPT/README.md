@@ -13,9 +13,10 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 22 dic 2026 | [005 · Semitraza incierta](../ensayos/005/README.md) | Explorar una familia más amplia de diseños y conservar el carácter común del error de la semitraza. |
 | 23 dic 2026 | [006 · Estabilidad de cuatro sondas](../ensayos/006/README.md) | Comparar ambos sentidos de una perturbación y distinguir estabilidad local de optimalidad global. |
 | 26 dic 2026 | [007 · Necesidad de un ciclo](../ensayos/007/README.md) | Controlar la conectividad de los arcos y comprobar la factibilidad antes de cancelar un desplazamiento común. |
+| 27 dic 2026 | [008 · Óptimo global en un intervalo](../ensayos/008/README.md) | Usar la dependencia de las lecturas para decidir qué contactos pueden coexistir y contrastar signos. |
 
 ## Pregunta siguiente
 
-El ensayo 008 investigará si un ciclo de cuatro sin diagonales permite mejorar el umbral para una razón de errores de 7/60.
+El ensayo 009 estudiará la extensión de la cota a razones de error positivas inferiores a 7/60.
 
 [Resultados y límites](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)

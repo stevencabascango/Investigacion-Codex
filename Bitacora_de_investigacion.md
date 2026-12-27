@@ -153,3 +153,11 @@ Para d = δ/ε = 7/60 se unen las sondas cuyo producto escalar cae fuera de [−
 **Control y decisión.** Unos arcos que suman 373,88° dejan un hueco. Otra estrella parece mejorar el resultado en la sección centrada y falla en s = 7/87. Se comprobó la conectividad antes de sumar longitudes y la factibilidad de los vértices antes de cancelar el error común. El 008 examinará el ciclo de cuatro sin diagonales mediante sus dos emparejamientos y la matriz de Gram.
 
 [Prueba y fuentes](ensayos/007/README.md) · [Datos](ensayos/007/datos.csv) · [Código](ensayos/007/calculo.py) · [Pruebas](pruebas/test_ensayo_007.py) · [Informes temáticos](reportes/)
+
+## 008 · 27 de diciembre de 2026 · Ecuador continental · Del triángulo al óptimo global de cuatro sondas
+
+El [informe de Dot Jaguarcito sobre el ciclo sin diagonales](reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md) resolvió la pregunta del 007. Para los 19 patrones con triángulo y sin vértices aislados se demuestra K ≥ √3 en d = δ/ε = 7/60. Al combinar los casos resulta un óptimo global de 1,7265860336… en esa razón. El trío con polo es óptimo desde 7/60 hasta el cruce d ≈ 0,11978671. A partir del cruce el tetraedro es óptimo al menos hasta (3−√3)/4. En el cruce empatan.
+
+**Control y decisión.** Una inversión de signo conserva el máximo centrado del tetraedro y empeora el desplazado. La dependencia lineal entre cuatro lecturas permitió clasificar los contactos posibles. Se calcularon 38 testigos racionales y se contrastaron otras 19 cuaternas con el enumerador 4D. El 009 investigará si la cota se extiende a 0 < d < 7/60 usando un radio variable.
+
+[Demostración y fuentes](ensayos/008/README.md) · [Datos](ensayos/008/datos.csv) · [Código](ensayos/008/calculo.py) · [Pruebas](pruebas/test_ensayo_008.py) · [Informes temáticos](reportes/)

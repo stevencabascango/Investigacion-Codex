@@ -13,10 +13,13 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [005](../ensayos/005/README.md) | Semitraza con error máximo $\delta$ | El ensayo identifica la altura óptima de tres sondas equiespaciadas que acompañan a un polo para $0\le\delta/\varepsilon\le 1/6$. La optimalidad global sigue abierta. |
 | [006](../ensayos/006/README.md) | Alturas y azimuts independientes | El mínimo es estricto salvo simetrías para un polo con las otras alturas en [−1/5, 1/2]. A razón 3/20 lo supera el tetraedro fuera de esa franja. |
 | [007](../ensayos/007/README.md) | Parejas fuera de la franja en 7/60 | Una mejora estricta requiere un grafo sin aislados y con al menos un ciclo. Quedan 22 patrones etiquetados. |
+| [008](../ensayos/008/README.md) | Cuatro sondas fijas y semitraza incierta | Óptimo global entre 7/60 y (3−√3)/4. El trío con polo y el tetraedro empatan en el cruce. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
-**008 · Propuesta.** Estudiar el ciclo de cuatro sin diagonales mediante las restricciones sobre los dos emparejamientos opuestos.
+El [informe del ciclo sin diagonales](../reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md) excluye tres patrones. El 008 resuelve los 19 restantes con triángulo.
+
+**009 · Propuesta.** Evaluar la cota para razones de error positivas inferiores a 7/60.
 
 [Informes temáticos de diciembre](../reportes/)
 
