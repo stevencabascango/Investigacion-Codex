@@ -127,6 +127,7 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 
 ## Informes temáticos
 
+- [2026-12-27 · Cuatro sondas: extensión del óptimo hacia menor error de semitraza](reportes/2026-12-27-cuatro-sondas-extension-del-optimo.md)
 - [2026-12-27 · Cuatro sondas: el ciclo sin diagonales no mejora el umbral](reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md)
 - [2026-12-24 · Una traza faltante cuesta una curva; una traza errónea, dos](reportes/2026-12-24-trazas-faltantes-y-erroneas.md)
 - [2026-12-24 · La incidencia pierde 116 direcciones; 16 trazas recuperan la rama genérica](reportes/2026-12-24-incidencia-deformaciones-y-16-trazas.md)
