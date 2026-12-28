@@ -14,9 +14,10 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 23 dic 2026 | [006 · Estabilidad de cuatro sondas](../ensayos/006/README.md) | Comparar ambos sentidos de una perturbación y distinguir estabilidad local de optimalidad global. |
 | 26 dic 2026 | [007 · Necesidad de un ciclo](../ensayos/007/README.md) | Controlar la conectividad de los arcos y comprobar la factibilidad antes de cancelar un desplazamiento común. |
 | 27 dic 2026 | [008 · Óptimo global en un intervalo](../ensayos/008/README.md) | Usar la dependencia de las lecturas para decidir qué contactos pueden coexistir y contrastar signos. |
+| 28 dic 2026 | [009 · Cuatro sondas con error pequeño](../ensayos/009/README.md) | Conservar la cota variable en el paralelogramo y distinguir los costes lineal y cuadrático. |
 
 ## Pregunta siguiente
 
-El ensayo 009 estudiará la extensión de la cota a razones de error positivas inferiores a 7/60.
+El ensayo 010 estudiará la variación transversal del determinante de salto en el [modelo de Penrose–Ward](../reportes/2026-12-28-ward-salto-y-jet-finito.md).
 
 [Resultados y límites](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)

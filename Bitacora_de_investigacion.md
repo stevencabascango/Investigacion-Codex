@@ -164,3 +164,11 @@ El [informe de Dot Jaguarcito sobre el ciclo sin diagonales](reportes/2026-12-27
 **Control y decisión.** Una inversión de signo conserva el máximo centrado del tetraedro y empeora el desplazado. La dependencia lineal entre cuatro lecturas permitió clasificar los contactos posibles. Se calcularon 38 testigos racionales y se contrastaron otras 19 cuaternas con el enumerador 4D. El 009 investigará si la cota se extiende a 0 < d < 7/60 usando un radio variable.
 
 [Demostración y fuentes](ensayos/008/README.md) · [Datos](ensayos/008/datos.csv) · [Código](ensayos/008/calculo.py) · [Pruebas](pruebas/test_ensayo_008.py) · [Informes temáticos](reportes/)
+
+## 009 · 28 de diciembre de 2026 · Ecuador continental · Cuatro sondas cuando el error de semitraza tiende a cero
+
+Los informes de Dot Jaguarcito [sobre el ciclo](reportes/2026-12-27-cuatro-sondas-extension-del-optimo.md) y [sobre el óptimo desde 0,088](reportes/2026-12-27-cuatro-sondas-optimo-desde-0088.md) dejaron pendiente 0 < d < 0,088. Con dos particiones accesibles, conservar M² en el paralelogramo da una contradicción de margen al menos 17/2700 hasta d = 1/10. Al combinar los intervalos, el polo y trío regular del 006 son el único óptimo salvo rotación y permutación para 0 < d ≤ 7/60. Se mantienen las hipótesis de cuatro sondas fijas y separación espectral del 005.
+
+**Control y decisión.** La cuerda con techo 1,341 pierde margen en 0,087. Se comprobaron 14 testigos racionales y 57 comparaciones independientes de reserva. Cerca de cero dejar el trío en el ecuador cuesta orden d², invertir además una ecuatorial cuesta orden d. El 010 investigará el término transversal del determinante de salto en el [modelo de Penrose–Ward](reportes/2026-12-28-ward-salto-y-jet-finito.md).
+
+[Demostración y fuentes](ensayos/009/README.md) · [Datos](ensayos/009/datos.csv) · [Código](ensayos/009/calculo.py) · [Pruebas](pruebas/test_ensayo_009.py) · [Informes temáticos](reportes/)
