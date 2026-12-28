@@ -8,6 +8,7 @@ Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de
 
 ## Aportaciones identificadas
 
+- [2026-12-27 · Cuatro sondas: óptimo certificado desde d = 0.088](../reportes/2026-12-27-cuatro-sondas-optimo-desde-0088.md)
 - [2026-12-27 · Cuatro sondas: extensión del óptimo hacia menor error de semitraza](../reportes/2026-12-27-cuatro-sondas-extension-del-optimo.md)
 - [2026-12-27 · Cuatro sondas: el ciclo sin diagonales no mejora el umbral](../reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md)
 - [2026-12-24 · Una traza faltante cuesta una curva; una traza errónea, dos](../reportes/2026-12-24-trazas-faltantes-y-erroneas.md)
