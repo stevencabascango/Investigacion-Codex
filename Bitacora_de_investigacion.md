@@ -127,6 +127,7 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 
 ## Informes temáticos
 
+- [2026-12-28 · Penrose–Ward: un jet finito no detecta todas las rectas de salto](reportes/2026-12-28-ward-salto-y-jet-finito.md)
 - [2026-12-27 · Cuatro sondas: óptimo certificado desde d = 0.088](reportes/2026-12-27-cuatro-sondas-optimo-desde-0088.md)
 - [2026-12-27 · Cuatro sondas: extensión del óptimo hacia menor error de semitraza](reportes/2026-12-27-cuatro-sondas-extension-del-optimo.md)
 - [2026-12-27 · Cuatro sondas: el ciclo sin diagonales no mejora el umbral](reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md)
