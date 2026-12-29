@@ -172,3 +172,11 @@ Los informes de Dot Jaguarcito [sobre el ciclo](reportes/2026-12-27-cuatro-sonda
 **Control y decisión.** La cuerda con techo 1,341 pierde margen en 0,087. Se comprobaron 14 testigos racionales y 57 comparaciones independientes de reserva. Cerca de cero dejar el trío en el ecuador cuesta orden d², invertir además una ecuatorial cuesta orden d. El 010 investigará el término transversal del determinante de salto en el [modelo de Penrose–Ward](reportes/2026-12-28-ward-salto-y-jet-finito.md).
 
 [Demostración y fuentes](ensayos/009/README.md) · [Datos](ensayos/009/datos.csv) · [Código](ensayos/009/calculo.py) · [Pruebas](pruebas/test_ensayo_009.py) · [Informes temáticos](reportes/)
+
+## 010 · 29 de diciembre de 2026 · Ecuador continental · Cuándo la curvatura delata una recta de salto
+
+La ampliación del [informe de Dot Jaguarcito](reportes/2026-12-28-ward-salto-y-jet-finito.md) resolvió la pregunta transversal del 009. Para un salto de tipo (1,−1) con determinante de evaluación τ de cero simple y base holomorfa de secciones, el coeficiente de orden cuatro de tr(F∧F) en el volumen coordenado es $-12(\tau_a\tau_d-\tau_b\tau_c)^2$ sobre el divisor. En la exponencial es distinto de cero. Un segundo modelo con τ = a tiene tr(F∧F) idénticamente nula pese a la singularidad.
+
+**Control y decisión.** El núcleo de evaluación determina el término principal y el transporte paralelo excluye una extensión holomorfa incluso en el caso nulo. Se verificó la identidad polinómica por 625 evaluaciones exactas y se contrastaron dos cartas. El 011 investigará si quedan polos de orden inferior al restar $2(\partial_a\partial_d-\partial_b\partial_c)^2\log\tau$. El resultado es local para Yang–Mills complejo.
+
+[Demostración y fuentes](ensayos/010/README.md) · [Datos](ensayos/010/datos.csv) · [Código](ensayos/010/calculo.py) · [Pruebas](pruebas/test_ensayo_010.py) · [Informes temáticos](reportes/)

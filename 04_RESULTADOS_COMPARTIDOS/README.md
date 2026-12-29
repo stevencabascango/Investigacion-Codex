@@ -15,12 +15,13 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [007](../ensayos/007/README.md) | Parejas fuera de la franja en 7/60 | Una mejora estricta requiere un grafo sin aislados y con al menos un ciclo. Quedan 22 patrones etiquetados. |
 | [008](../ensayos/008/README.md) | Cuatro sondas fijas y semitraza incierta | Óptimo global entre 7/60 y (3−√3)/4. El trío con polo y el tetraedro empatan en el cruce. |
 | [009](../ensayos/009/README.md) | Semitraza con error pequeño | El polo con trío regular es el único óptimo salvo rotación y permutación para 0 < δ/ε ≤ 7/60. |
+| [010](../ensayos/010/README.md) | Recta de salto simple de tipo (1,−1) con base holomorfa de secciones | La conormal fija el coeficiente de orden cuatro de tr(F∧F). El caso nulo exige otro control. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
 El [informe del ciclo sin diagonales](../reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md) excluye tres patrones. El 008 resuelve los 19 restantes con triángulo.
 
-**010 · Propuesta.** Calcular el primer término transversal del determinante de salto en el [modelo de Penrose–Ward](../reportes/2026-12-28-ward-salto-y-jet-finito.md).
+**011 · Propuesta.** Comparar todos los términos polares de la densidad de curvatura con los que predice el determinante de salto.
 
 [Informes temáticos de diciembre](../reportes/)
 
