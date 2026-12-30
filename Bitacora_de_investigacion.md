@@ -127,6 +127,8 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 
 ## Informes temáticos
 
+- [2026-12-30 · Penrose–Ward: identidad ambiente exacta en el modelo de cuatro raíces](reportes/2026-12-30-ward-identidad-ambiente.md)
+
 - [2026-12-29 · Penrose–Ward: cancelación de polos en todas las transversales y resto constante](reportes/2026-12-29-ward-jet-transversal.md)
 
 - [2026-12-29 · Penrose–Ward: curvatura escalar, conormal nula y contacto cúbico](reportes/2026-12-29-ward-curvatura-y-contacto.md)
