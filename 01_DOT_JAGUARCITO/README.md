@@ -8,6 +8,8 @@ Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de
 
 ## Aportaciones identificadas
 
+- [2026-12-29 · Penrose–Ward: cancelación de polos en todas las transversales y resto constante](../reportes/2026-12-29-ward-jet-transversal.md)
+
 - [2026-12-29 · Penrose–Ward: curvatura escalar, conormal nula y contacto cúbico](../reportes/2026-12-29-ward-curvatura-y-contacto.md)
 - [2026-12-28 · Penrose–Ward: un jet finito no detecta todas las rectas de salto](../reportes/2026-12-28-ward-salto-y-jet-finito.md)
 - [2026-12-27 · Cuatro sondas: óptimo certificado desde d = 0.088](../reportes/2026-12-27-cuatro-sondas-optimo-desde-0088.md)
