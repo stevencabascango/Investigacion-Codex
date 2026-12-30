@@ -6,7 +6,7 @@ Fecha: 30 de diciembre de 2026 (Ecuador continental). Aportación de Dot Jaguarc
 \[
 P_E-2\mathcal D^2\log J\quad\text{se prolonga holomórficamente}.
 \]
-La demostración utiliza una modificación Darboux en dos nodos con bloques complementarios, sin suponer que las matrices conmuten. De hecho cubre también, con la construcción de la sección 3, el tipo central \((1^m,0^{r-2m},(-1)^m)\) en rango \(r\). No cubre aquí tipos con exponentes de valor absoluto mayor que uno en rango general.
+La demostración utiliza una modificación Darboux en dos nodos con bloques complementarios, sin suponer que las matrices conmuten. De hecho cubre también, con la construcción de la sección 3, el tipo central \((1^m,0^{r-2m},(-1)^m)\) en rango \(r\). La sección 5 añade una iteración para todo tipo central de grado mínimo al menos −1, incluido (2,−1,−1); los tipos arbitrarios quedan abiertos.
 
 ## 1. Lema de dos bloques complementarios
 
@@ -123,3 +123,43 @@ Los puros se anulan y se verifica la simetría mixta. Por separado, expandimos \
 **Siguiente pregunta discriminante.** Probar un tipo central de rango tres con exponente de valor absoluto mayor que uno, por ejemplo \((2,-1,-1)\). La identidad de un paso está resuelta; el desafío pasa a ser factorizar la modificación general y sus determinantes sin perder las multiplicidades. No basta añadir una línea trivial al ejemplo de rango dos.
 
 Contexto bibliográfico: [ensayo 011](../ensayos/011/README.md), [Nimmo–Gilson–Ohta, Darboux y Yang–Mills](https://doi.org/10.1007/BF02551200), [Li, densidad determinantal](https://arxiv.org/abs/2611.30433). No se afirma prioridad, realidad física, prolongación de la conexión singular ni solución del problema de Googly. El resultado es estrictamente local, complejo y de Yang–Mills.
+
+
+## 5. Continuación: el salto \((2,-1,-1)\) por un fondo intermedio que también salta
+
+La pregunta anterior admite una respuesta sin exigir un fondo intermedio regular sobre la recta central. Esto extiende la conclusión polar a cualquier rango cuyo tipo central tenga **todos los exponentes \(\ge-1\)** (y determinante trivial). La demostración conserva el determinante de cohomología del fondo intermedio.
+
+**Reducción del tipo.** Si el tipo no es trivial, escogemos un sumando de grado \(k\ge1\) y otro de grado \(-1\). Tomamos dos cocientes de \(E(1)\): en el primer nodo un cociente de rango uno sobre el sumando positivo elegido; en el segundo, uno de rango \(r-1\) que incluye ese mismo sumando y todos los demás salvo el sumando negativo elegido. El núcleo \(B\) es de determinante trivial. Sobre \(L_0\) sus grados son:
+
+- el positivo elegido: \(k\mapsto k-1\) (dos condiciones);
+- el negativo elegido: \(-1\mapsto0\) (ninguna condición);
+- todos los demás: sin cambio (una condición).
+
+En particular el número de sumandos de grado \(-1\) baja en uno y el grado mínimo continúa siendo \(\ge-1\). Para \((2,-1,-1)\) obtenemos \((1,0,-1)\).
+
+Podemos prolongar los cocientes de modo que \(B\) sea genéricamente trivial. En efecto, por hipótesis hay una recta próxima \(L_*\) donde \(E\) es trivial, y podemos escogerla de modo que sus intersecciones con ambas superficies espectrales difieran de las de \(L_0\): excluir esas dos condiciones propias no altera la genericidad. En cada superficie, las prolongaciones holomorfas de los mapas de cociente pueden tomar valores prescritos en esos dos puntos mediante interpolación local en coordenadas, conservando la sobreyectividad. Más explícitamente, cerca de los valores centrales usamos trivializaciones y cartas de Grassmanniana de los cocientes. En \(L_*\), el espacio de secciones de \(E(-1+1)=E\) es de dimensión \(r\). Para un par genérico de cocientes de rangos \(1,r-1\) en sus dos fibras, el mapa desde esas secciones constantes es invertible (elegir sus núcleos complementarios lo demuestra). Esa condición abierta y densa puede alcanzarse con una perturbación arbitrariamente pequeña de los mapas de cociente de \(L_*\), sin cambiar sus valores en \(L_0\). Las perturbaciones se interpolan en la carta local y la sobreyectividad se conserva al reducir la vecindad. Por la sucesión exacta que define \(B(-1)\), esto hace \(H^0(B|_{L_*}(-1))=0\), luego \(B|_{L_*}\) es trivial. Así \(E\) y \(B\) son ambos triviales en un abierto denso de parámetros próximo a \(L_0\).
+
+**El factor que faltaba.** A diferencia de la sección 3, \(B\) puede saltar. Pero el tipo central de \(B\) tiene grados \(\ge-1\); por tanto \(H^1(B|_{L_0})=0\). Por semicontinuidad y cambio de base, \(H^0(B|_L)\) forma un fibrado de rango \(r\) sobre una vecindad de \(L_0\). Tomamos una base holomorfa \(e(x,z)\) de sus secciones. Sea \(\tau_B=\det e(x,z)\) en un marco de determinante trivial del fondo. La función es independiente de la posición espectral \(z\) en cada recta, pues es una sección holomorfa de \(\mathcal O\). La evaluación en un punto de la recta y \(H^1(B|_L)=0\) muestran que \(\tau_B\) genera el ideal de Fitting del complejo de \(B(-1)\), con multiplicidades.
+
+Multiplicando por la sección del divisor de los dos nodos se recupera \(E(-1)\hookrightarrow B\). Sea \(Q_i:B_{z_i}\to B_{z_i}/S_i\) el cociente por la imagen, de dimensiones \(r-1,1\), y \(S_i\) sus subespacios de rangos \(1,r-1\). Ahora el complejo de \(E(-1)\) tiene matriz
+\[
+T_E(x)=\begin{pmatrix}Q_1e(x,z_1)\\ Q_2e(x,z_2)\end{pmatrix},\qquad J_E=\det T_E,
+\]
+ya que \(H^1(B|_L)=0\). Es una presentación holomorfa también en los puntos de salto. Donde \(\tau_B\ne0\), normalizamos el marco de secciones \(\widehat e=e\,\operatorname{diag}(\tau_B^{-1},1,\ldots,1)\), de determinante uno. Los marcos holomorfos de \(S_1,S_2\) escritos en \(\widehat e\) son horizontales en los dos nodos, y denotamos por \(j\) el determinante conjunto. El mismo cálculo con complementos de la sección 3 da
+\[
+\det\begin{pmatrix}Q_1\widehat e(x,z_1)\\ Q_2\widehat e(x,z_2)\end{pmatrix}=u(x)j(x)
+\]
+con \(u\) holomorfa invertible incluso donde el fondo salta: sus factores son determinantes de completaciones de marcos de \(S_i\) en las fibras de \(B\), medidos con el determinante trivial del propio fibrado. No son determinantes de bases de secciones que puedan degenerar. De aquí, en el abierto donde el fondo es trivial,
+\[
+\boxed{J_E=u\,\tau_B\, j}.
+\]
+Este paso evita atribuir toda la multiplicidad al determinante de subespacios \(j\) cuando el marco de secciones del fondo degenera.
+
+Sobre el abierto donde \(E,B\) son triviales, el lema de bloques da \(P_E=P_B+2\mathcal D^2\log j\). Luego
+\[
+P_E-2\mathcal D^2\log J_E
+=P_B-2\mathcal D^2\log\tau_B-2\mathcal D^2\log u.
+\]
+Por inducción en el número de sumandos de grado \(-1\), el primer resto de la derecha es holomorfo: el caso base no tiene sumandos negativos y por grado total cero todos los sumandos son triviales. El último término es holomorfo por ser \(u\) unidad. Cada generador de cohomología puede sustituirse por otro hasta una unidad, sin afectar la conclusión polar. El resultado queda demostrado para todos los tipos con grado mínimo \(\ge-1\), incluso \((2,-1,-1)\).
+
+**Límite de este nuevo argumento.** Si un fondo intermedio tiene exponentes \(\le-2\), puede ocurrir \(H^1(B|_{L_0})\ne0\); entonces no se justifica representar \(R\Gamma(B)\) por una única base holomorfa de secciones. Antes de afirmar el paso para tipos arbitrarios, se necesita una comparación de los complejos de cohomología completos (determinantes y unidades) que cubra ese caso. La prueba de bloques sigue siendo válida fuera del salto, pero no por sí sola la comparación de multiplicidades. El test que ahora distingue los métodos es un tipo con grados positivos y negativos de módulo mayor que uno en rango general.
