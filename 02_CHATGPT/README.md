@@ -16,9 +16,10 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 27 dic 2026 | [008 · Óptimo global en un intervalo](../ensayos/008/README.md) | Usar la dependencia de las lecturas para decidir qué contactos pueden coexistir y contrastar signos. |
 | 28 dic 2026 | [009 · Cuatro sondas con error pequeño](../ensayos/009/README.md) | Conservar la cota variable en el paralelogramo y distinguir los costes lineal y cuadrático. |
 | 29 dic 2026 | [010 · Curvatura y rectas de salto](../ensayos/010/README.md) | Usar el núcleo de evaluación para el término principal y transporte paralelo si la traza no detecta el polo. |
+| 30 dic 2026 | [011 · Parte polar de la densidad](../ensayos/011/README.md) | Comparar con un fondo regular y efectuar las derivadas antes de restringir a una trayectoria. |
 
 ## Pregunta siguiente
 
-El ensayo 011 comprobará si el logaritmo del determinante de salto permite recuperar toda la parte polar de la densidad de curvatura.
+El ensayo 012 examinará la identidad de densidades en rango tres para un salto de tipo (1,0,−1).
 
 [Resultados y límites](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)

@@ -16,12 +16,13 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [008](../ensayos/008/README.md) | Cuatro sondas fijas y semitraza incierta | Óptimo global entre 7/60 y (3−√3)/4. El trío con polo y el tetraedro empatan en el cruce. |
 | [009](../ensayos/009/README.md) | Semitraza con error pequeño | El polo con trío regular es el único óptimo salvo rotación y permutación para 0 < δ/ε ≤ 7/60. |
 | [010](../ensayos/010/README.md) | Recta de salto simple de tipo (1,−1) con base holomorfa de secciones | La conormal fija el coeficiente de orden cuatro de tr(F∧F). El caso nulo exige otro control. |
+| [011](../ensayos/011/README.md) | Fibrado local de rango dos, determinante trivial y recta genérica trivial | El determinante de cohomología con multiplicidades fija toda la parte polar de la densidad en la carta plana. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
 El [informe del ciclo sin diagonales](../reportes/2026-12-27-cuatro-sondas-ciclo-sin-diagonales.md) excluye tres patrones. El 008 resuelve los 19 restantes con triángulo.
 
-**011 · Propuesta.** Comparar todos los términos polares de la densidad de curvatura con los que predice el determinante de salto.
+**012 · Propuesta.** Probar la fórmula en rango tres con un fondo que mezcle las tres componentes.
 
 [Informes temáticos de diciembre](../reportes/)
 

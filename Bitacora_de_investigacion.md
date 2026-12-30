@@ -185,3 +185,11 @@ La ampliación del [informe de Dot Jaguarcito](reportes/2026-12-28-ward-salto-y-
 **Control y decisión.** El núcleo de evaluación determina el término principal y el transporte paralelo excluye una extensión holomorfa incluso en el caso nulo. Se verificó la identidad polinómica por 625 evaluaciones exactas y se contrastaron dos cartas. El 011 investigará si quedan polos de orden inferior al restar $2(\partial_a\partial_d-\partial_b\partial_c)^2\log\tau$. El resultado es local para Yang–Mills complejo.
 
 [Demostración y fuentes](ensayos/010/README.md) · [Datos](ensayos/010/datos.csv) · [Código](ensayos/010/calculo.py) · [Pruebas](pruebas/test_ensayo_010.py) · [Informes temáticos](reportes/)
+
+## 011 · 30 de diciembre de 2026 · Ecuador continental · La parte polar de la densidad de Yang–Mills a partir del salto
+
+Tras la [identidad de Dot Jaguarcito para cuatro raíces distintas](reportes/2026-12-30-ward-identidad-ambiente.md), se demuestra localmente en rango dos que $P-2\mathcal D^2\log J$ se prolonga holomórficamente. Se exige fibrado holomorfo de determinante trivial en la carta plana compleja, trivial sobre la recta genérica próxima. El determinante de cohomología $J$ conserva las multiplicidades. Una modificación por pares reduce el salto $(k,-k)$ a un fondo regular. No se deduce extensión de la conexión.
+
+**Control y decisión.** En un modelo con un nodo de multiplicidad $2k$, 12 casos racionales y seis de reserva concuerdan con el resto $-4\lambda^2$. El mismo determinante restringido al eje admite densidades que difieren en un polo de orden dos. Hay que derivar antes de restringir. El 012 estudiará el salto $(1,0,-1)$ en rango tres con un fondo que mezcle las tres componentes.
+
+[Demostración y fuentes](ensayos/011/README.md) · [Datos](ensayos/011/datos.csv) · [Código](ensayos/011/calculo.py) · [Pruebas](pruebas/test_ensayo_011.py) · [Informes temáticos](reportes/)
