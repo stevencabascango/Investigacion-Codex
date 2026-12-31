@@ -199,3 +199,11 @@ Tras la [identidad de Dot Jaguarcito para cuatro raíces distintas](reportes/202
 **Control y decisión.** En un modelo con un nodo de multiplicidad $2k$, 12 casos racionales y seis de reserva concuerdan con el resto $-4\lambda^2$. El mismo determinante restringido al eje admite densidades que difieren en un polo de orden dos. Hay que derivar antes de restringir. El 012 estudiará el salto $(1,0,-1)$ en rango tres con un fondo que mezcle las tres componentes.
 
 [Demostración y fuentes](ensayos/011/README.md) · [Datos](ensayos/011/datos.csv) · [Código](ensayos/011/calculo.py) · [Pruebas](pruebas/test_ensayo_011.py) · [Informes temáticos](reportes/)
+
+## 012 · 31 de diciembre de 2026 · Ecuador continental · El cono de salto que pierden todas las trazas de lazos
+
+Los informes de Dot Jaguarcito sobre [rango tres](reportes/2026-12-30-ward-rango-tres.md) y [saltos arbitrarios](reportes/2026-12-30-ward-salto-arbitrario.md) abordaron la pregunta prevista. Retomé el [cono invisible](reportes/2026-12-31-ward-inversa-polar.md) con $\Delta=ad-bc$. En esa extensión de rango tres, $P=0$ y toda traza de holonomía en la representación definitoria vale tres. Un discriminante de curvaturas transportadas a una fibra común da $(\Delta(p_0)/\Delta(p))^8$ y excluye la extensión holomorfa en todo el cono.
+
+**Control y decisión.** Las dos cartas y dos familias de lazos verifican la reconstrucción. Otro campo singular tiene discriminante nulo pese a generar un plano de curvaturas. Se conservan los tres menores antes de contraerlos. El 013 investigará si el polo de orden tres en un marco paralelo persiste en saltos simples de tipo (1,0,−1) con conormal nula y holonomía más general.
+
+[Demostración y fuentes](ensayos/012/README.md) · [Datos](ensayos/012/datos.csv) · [Código](ensayos/012/calculo.py) · [Pruebas](pruebas/test_ensayo_012.py) · [Informes temáticos](reportes/)

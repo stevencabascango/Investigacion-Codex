@@ -1,6 +1,6 @@
 # Resultados compartidos
 
-La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cronológico. Al 30 de diciembre de 2026 hay **11 ensayos numerados y 18 informes temáticos**. Los ensayos 001–009 estudian cómo distinguir reglas y decidir incidencias. Los ensayos 010–011 estudian las singularidades de la densidad de Yang–Mills. El índice resume los resultados comunicados y sus hipótesis. La revisión matemática independiente queda pendiente.
+La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cronológico. Al 31 de diciembre de 2026 hay **12 ensayos numerados y 19 informes temáticos**. Los ensayos 001–009 estudian cómo distinguir reglas y decidir incidencias. Los ensayos 010–012 estudian las singularidades de Yang–Mills y su detección. El índice resume los resultados comunicados y sus hipótesis. La revisión matemática independiente queda pendiente.
 
 ## Ensayos y condiciones de aplicación
 
@@ -17,6 +17,7 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [009](../ensayos/009/README.md) | Semitraza con error pequeño | El polo con trío regular es el único óptimo salvo rotación y permutación para 0 < δ/ε ≤ 7/60. |
 | [010](../ensayos/010/README.md) | Recta de salto simple de tipo (1,−1) con base holomorfa de secciones | La conormal fija el coeficiente de orden cuatro de tr(F∧F). El caso nulo exige otro control. |
 | [011](../ensayos/011/README.md) | Fibrado local de rango dos, determinante trivial y recta genérica trivial | El determinante de cohomología con multiplicidades fija toda la parte polar de la densidad en la carta plana. |
+| [012](../ensayos/012/README.md) | Cono de salto de rango tres | Las trazas de lazos coinciden con las triviales. Un discriminante relativo de curvatura permite recuperar el cono en este modelo. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 
@@ -33,6 +34,8 @@ En conjunto, 008 y 009 sitúan el cambio de diseño en $d_*\approx 0{,}11978671$
 | ¿Basta una expansión finita para detectar todos los saltos? | El [ejemplo del 28 de diciembre](../reportes/2026-12-28-ward-salto-y-jet-finito.md) admite transiciones que coinciden hasta el orden elegido y difieren en las rectas de salto. |
 | ¿Qué se pierde al estudiar una sola trayectoria? | Los [ejemplos de contacto](../reportes/2026-12-29-ward-curvatura-y-contacto.md) distinguen el comportamiento transversal del tangencial. Al [cálculo transversal](../reportes/2026-12-29-ward-jet-transversal.md) le sigue la [identidad en los cuatro parámetros](../reportes/2026-12-30-ward-identidad-ambiente.md) para el modelo de cuatro raíces distintas. |
 | ¿Qué pasó con la pregunta 012 del ensayo 011? | El [informe de rango tres](../reportes/2026-12-30-ward-rango-tres.md) estudia el salto (1, 0, −1) con mezcla de las tres componentes. La [continuación](../reportes/2026-12-30-ward-salto-arbitrario.md) trata tipos centrales arbitrarios de grado total cero. Ambos son informes de Dot Jaguarcito sin número de ensayo. |
+
+El [informe inverso del 31 de diciembre](../reportes/2026-12-31-ward-inversa-polar.md) clasifica la visibilidad escalar de las componentes. El [012](../ensayos/012/README.md) analiza la extensión de rango tres sobre el cono invisible.
 
 **Alcance.** La continuación considera un fibrado holomorfo de determinante trivial, trivial en la recta genérica próxima, en una carta plana compleja. El determinante de cohomología con multiplicidades determina la parte polar de la densidad. El término regular puede variar y la extensión de la conexión requiere un argumento aparte.
 
