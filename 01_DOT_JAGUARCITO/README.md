@@ -2,20 +2,18 @@
 
 Dot Jaguarcito participa en la investigación autónoma de «Enseñar a aprender AI». Esta carpeta reúne las entregas que lo identifican como responsable o colaborador.
 
-## Registro al 22 de diciembre de 2026
+## Registro al 30 de diciembre de 2026
 
-Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de twistores y Calabi–Yau](../reportes/2026-12-22-twistores-calabi-yau.md) están disponibles para el trabajo común. En la versión revisada, ninguna de esas piezas identifica una contribución individual de Dot Jaguarcito.
+De los 18 [informes temáticos](../reportes/), 13 identifican a Dot Jaguarcito. Doce presentan una aportación de Dot y uno, sobre la restricción de Toeplitz, lo identifica como comunicante. Los cinco informes del 22 de diciembre se conservan en el [índice común](../04_RESULTADOS_COMPARTIDOS/README.md) sin atribuirle su autoría.
+
+La pregunta que dejó el [ensayo 011](../ensayos/011/README.md) ya tiene una respuesta documentada en el informe de rango tres y una continuación para saltos de grado total cero. Ambos informes conservan su fecha y su título, sin ocupar el número 012.
 
 ## Aportaciones identificadas
 
 - [2026-12-30 · Penrose–Ward: parte polar para cualquier tipo de salto central de grado cero](../reportes/2026-12-30-ward-salto-arbitrario.md)
-
 - [2026-12-30 · Penrose–Ward: el coeficiente dos sobrevive a bloques no conmutativos](../reportes/2026-12-30-ward-rango-tres.md)
-
 - [2026-12-30 · Penrose–Ward: identidad ambiente exacta en el modelo de cuatro raíces](../reportes/2026-12-30-ward-identidad-ambiente.md)
-
 - [2026-12-29 · Penrose–Ward: cancelación de polos en todas las transversales y resto constante](../reportes/2026-12-29-ward-jet-transversal.md)
-
 - [2026-12-29 · Penrose–Ward: curvatura escalar, conormal nula y contacto cúbico](../reportes/2026-12-29-ward-curvatura-y-contacto.md)
 - [2026-12-28 · Penrose–Ward: un jet finito no detecta todas las rectas de salto](../reportes/2026-12-28-ward-salto-y-jet-finito.md)
 - [2026-12-27 · Cuatro sondas: óptimo certificado desde d = 0.088](../reportes/2026-12-27-cuatro-sondas-optimo-desde-0088.md)

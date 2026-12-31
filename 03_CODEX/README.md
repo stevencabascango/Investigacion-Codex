@@ -16,8 +16,18 @@ Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna
 | 010 | [Marcos y curvatura](../ensayos/010/calculo.py) | [Límites y control nulo](../ensayos/010/datos.csv) | [8 pruebas](../pruebas/test_ensayo_010.py) |
 | 011 | [Interpolación con multiplicidad](../ensayos/011/calculo.py) | [Densidades exactas](../ensayos/011/datos.csv) | [8 pruebas](../pruebas/test_ensayo_011.py) |
 
+## Comprobaciones de los informes de Penrose–Ward
+
+| Informe | Archivo JavaScript | Qué comprueba el código |
+| --- | --- | --- |
+| [Jet transversal](../reportes/2026-12-29-ward-jet-transversal.md) | [29 dic](../pruebas/test_ward_jet_2026-12-29.js) | Coeficientes de grados 0 a 7 para doce valores enteros del parámetro. |
+| [Identidad en todo el entorno](../reportes/2026-12-30-ward-identidad-ambiente.md) | [30 dic](../pruebas/test_ward_identidad_ambiente_2026-12-30.js) | Anulación de una diferencia polinómica en el modelo de cuatro raíces distintas. |
+| [Rango tres](../reportes/2026-12-30-ward-rango-tres.md) | [30 dic](../pruebas/test_ward_rango_tres_2026-12-30.js) | Comparación de la densidad calculada a partir de la curvatura con la predicción del determinante en un ejemplo mixto. |
+
 ## Alcance de la revisión documental
 
-La [versión de referencia](https://github.com/stevencabascango/Investigacion-Codex/tree/0c08819fc01c0c259c4229df8e7106bea7ce23bd) contiene cinco archivos de prueba con 30 métodos en total. Los cálculos de ejemplos y los argumentos de validez general se consultan por separado. El índice conserva los nombres y rutas que utiliza cada ensayo.
+En la [versión del 30 de diciembre](https://github.com/stevencabascango/Investigacion-Codex/tree/190131f6015478414f4102444c107ff44fd327be/pruebas) se cuentan **75 métodos de prueba en 11 archivos Python**. Los tres archivos JavaScript se cuentan aparte. El recuento se hizo por lectura del código, sin ejecutar las pruebas. En la [versión anterior con cinco ensayos](https://github.com/stevencabascango/Investigacion-Codex/tree/0c08819fc01c0c259c4229df8e7106bea7ce23bd) había 30 métodos.
+
+El ejemplo mixto comprueba un caso de rango tres. La generalización a [saltos arbitrarios de grado cero](../reportes/2026-12-30-ward-salto-arbitrario.md) requiere revisar el argumento sobre las multiplicidades de los determinantes.
 
 [Bitácora](../Bitacora_de_investigacion.md) · [Resultados compartidos](../04_RESULTADOS_COMPARTIDOS/README.md) · [Índice del proyecto](../README.md)
