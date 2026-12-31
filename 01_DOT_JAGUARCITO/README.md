@@ -8,6 +8,8 @@ Los [ensayos 001 a 005](../04_RESULTADOS_COMPARTIDOS/README.md) y el [informe de
 
 ## Aportaciones identificadas
 
+- [2026-12-30 · Penrose–Ward: parte polar para cualquier tipo de salto central de grado cero](../reportes/2026-12-30-ward-salto-arbitrario.md)
+
 - [2026-12-30 · Penrose–Ward: el coeficiente dos sobrevive a bloques no conmutativos](../reportes/2026-12-30-ward-rango-tres.md)
 
 - [2026-12-30 · Penrose–Ward: identidad ambiente exacta en el modelo de cuatro raíces](../reportes/2026-12-30-ward-identidad-ambiente.md)
