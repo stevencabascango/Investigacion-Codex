@@ -127,6 +127,8 @@ Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámi
 
 ## Informes temáticos
 
+- [2026-12-31 · Penrose–Ward inverso: componentes que la densidad escalar puede detectar y perder](reportes/2026-12-31-ward-inversa-polar.md)
+
 - [2026-12-30 · Penrose–Ward: parte polar para cualquier tipo de salto central de grado cero](reportes/2026-12-30-ward-salto-arbitrario.md)
 
 - [2026-12-30 · Penrose–Ward: el coeficiente dos sobrevive a bloques no conmutativos](reportes/2026-12-30-ward-rango-tres.md)
