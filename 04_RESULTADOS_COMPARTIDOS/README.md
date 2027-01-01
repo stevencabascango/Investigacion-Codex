@@ -1,6 +1,6 @@
 # Resultados compartidos
 
-La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cronológico. Al 31 de diciembre de 2026 hay **12 ensayos numerados y 19 informes temáticos**. Los ensayos 001–009 estudian cómo distinguir reglas y decidir incidencias. Los ensayos 010–012 estudian las singularidades de Yang–Mills y su detección. El índice resume los resultados comunicados y sus hipótesis. La revisión matemática independiente queda pendiente.
+La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cronológico. Al 1 de enero de 2027 hay **13 ensayos numerados y 19 informes temáticos**. Los ensayos 001–009 estudian cómo distinguir reglas y decidir incidencias. Los ensayos 010–013 estudian las singularidades de Yang–Mills y su detección. El índice resume los resultados comunicados y sus hipótesis. La revisión matemática independiente queda pendiente.
 
 ## Ensayos y condiciones de aplicación
 
@@ -18,6 +18,7 @@ La [bitácora](../Bitacora_de_investigacion.md) reúne los ensayos en orden cron
 | [010](../ensayos/010/README.md) | Recta de salto simple de tipo (1,−1) con base holomorfa de secciones | La conormal fija el coeficiente de orden cuatro de tr(F∧F). El caso nulo exige otro control. |
 | [011](../ensayos/011/README.md) | Fibrado local de rango dos, determinante trivial y recta genérica trivial | El determinante de cohomología con multiplicidades fija toda la parte polar de la densidad en la carta plana. |
 | [012](../ensayos/012/README.md) | Cono de salto de rango tres | Las trazas de lazos coinciden con las triviales. Un discriminante relativo de curvatura permite recuperar el cono en este modelo. |
+| [013](../ensayos/013/README.md) | Salto simple con conormal isotrópica | El límite cúbico persiste en toda transversal holomorfa. En rango tres los logaritmos pueden aparecer arbitrariamente tarde. |
 
 En los ensayos con ruido, $\varepsilon$ acota el error de cada intensidad. La garantía distingue un autovalor mínimo nulo de uno al menos igual a $\gamma$. Las entradas intermedias quedan fuera de la comparación.
 

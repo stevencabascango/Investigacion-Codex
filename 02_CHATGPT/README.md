@@ -18,6 +18,7 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 29 dic 2026 | [010 · Curvatura y rectas de salto](../ensayos/010/README.md) | Usar el núcleo de evaluación para el término principal y transporte paralelo si la traza no detecta el polo. |
 | 30 dic 2026 | [011 · Parte polar de la densidad](../ensayos/011/README.md) | Comparar con un fondo regular y efectuar las derivadas antes de restringir a una trayectoria. |
 | 31 dic 2026 | [012 · El cono invisible a las trazas](../ensayos/012/README.md) | Transportar la curvatura a una fibra común y conservar los menores antes de calcular su discriminante. |
+| 1 ene 2027 | [013 · Crecimiento cúbico y logaritmos](../ensayos/013/README.md) | Derivar antes de restringir al arco y comparar la monodromía con la curvatura completa. |
 
 ## Seguimiento de la pregunta 012 · 30 de diciembre de 2026
 

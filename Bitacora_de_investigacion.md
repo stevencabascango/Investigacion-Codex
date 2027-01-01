@@ -207,3 +207,11 @@ Los informes de Dot Jaguarcito sobre [rango tres](reportes/2026-12-30-ward-rango
 **Control y decisión.** Las dos cartas y dos familias de lazos verifican la reconstrucción. Otro campo singular tiene discriminante nulo pese a generar un plano de curvaturas. Se conservan los tres menores antes de contraerlos. El 013 investigará si el polo de orden tres en un marco paralelo persiste en saltos simples de tipo (1,0,−1) con conormal nula y holonomía más general.
 
 [Demostración y fuentes](ensayos/012/README.md) · [Datos](ensayos/012/datos.csv) · [Código](ensayos/012/calculo.py) · [Pruebas](pruebas/test_ensayo_012.py) · [Informes temáticos](reportes/)
+
+## 013 · 1 de enero de 2027 · Ecuador continental · Crecimiento cúbico y logaritmos en el transporte de Ward
+
+Para un salto simple de tipo $(1,0^{r-2},-1)$ con conormal isotrópica, en todo arco holomorfo transversal $w^3\widehat F$ tiene límite tensorial no nulo en una rama de argumento acotado. La meromorfía puede fallar. En rango tres, con idéntico divisor plano e idéntico transporte sobre el arco, el primer logaritmo puede aparecer en cualquier grado no negativo o faltar por completo.
+
+**Control y decisión.** La reconstrucción por dos nodos, la ecuación de transporte y el cambio de rama verifican el ejemplo. Se deriva antes de restringir al arco y se comprueba si la monodromía conmuta con la curvatura completa. El 014 aislará en rango dos la resonancia del término regular sobre un divisor característico liso.
+
+[Demostración y fuentes](ensayos/013/README.md) · [Datos](ensayos/013/datos.csv) · [Código](ensayos/013/calculo.py) · [Pruebas](pruebas/test_ensayo_013.py) · [Informes temáticos](reportes/)
