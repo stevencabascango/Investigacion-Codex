@@ -215,3 +215,11 @@ Para un salto simple de tipo $(1,0^{r-2},-1)$ con conormal isotrópica, en todo 
 **Control y decisión.** La reconstrucción por dos nodos, la ecuación de transporte y el cambio de rama verifican el ejemplo. Se deriva antes de restringir al arco y se comprueba si la monodromía conmuta con la curvatura completa. El 014 aislará en rango dos la resonancia del término regular sobre un divisor característico liso.
 
 [Demostración y fuentes](ensayos/013/README.md) · [Datos](ensayos/013/datos.csv) · [Código](ensayos/013/calculo.py) · [Pruebas](pruebas/test_ensayo_013.py) · [Informes temáticos](reportes/)
+
+## 014 · 2 de enero de 2027 · Ecuador continental · Los tres grados logarítmicos de la curvatura de Ward en rango dos
+
+La resonancia del 013 permite grados 0, 1 y 2 en $\log w$ con el mismo divisor plano característico y la misma monodromía no trivial. Incluso con conexión idéntica sobre el arco, el primer logaritmo puede faltar o aparecer junto con su cuadrado en $w^{m+1}$ para cualquier entero $m\ge0$.
+
+**Control y decisión.** Truncar la serie dejó un término cuadrático en otra componente. Exigir que el inverso del potencial sea afín en $d$ sobre $b=c=0$ permitió aislar el grado uno. Se verificaron las seis componentes y el cambio de rama. El 015 investigará si los coeficientes logarítmicos pueden tener polos en transversales a un divisor liso característico de rango dos.
+
+[Demostración y fuentes](ensayos/014/README.md) · [Datos](ensayos/014/datos.csv) · [Código](ensayos/014/calculo.py) · [Pruebas](pruebas/test_ensayo_014.py) · [Informes temáticos](reportes/)

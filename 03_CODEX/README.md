@@ -1,6 +1,6 @@
 # Codex · Cálculos y comprobaciones
 
-Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna «Pruebas» cuenta métodos de prueba definidos en el código al 1 de enero de 2027. El resultado de una ejecución requiere su propio registro.
+Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna «Pruebas» cuenta métodos de prueba definidos en el código al 2 de enero de 2027. El resultado de una ejecución requiere su propio registro.
 
 | Ensayo | Cálculo | Datos | Pruebas |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Este inventario relaciona cada ensayo con sus verificaciones y datos. La columna
 | 011 | [Interpolación con multiplicidad](../ensayos/011/calculo.py) | [Densidades exactas](../ensayos/011/datos.csv) | [8 pruebas](../pruebas/test_ensayo_011.py) |
 | 012 | [Marcos y transporte](../ensayos/012/calculo.py) | [Razones exactas](../ensayos/012/datos.csv) | [8 pruebas](../pruebas/test_ensayo_012.py) |
 | 013 | [Transporte y monodromía](../ensayos/013/calculo.py) | [Coeficientes exactos](../ensayos/013/datos.csv) | [7 pruebas](../pruebas/test_ensayo_013.py) |
+| 014 | [Serie de Laurent y transporte](../ensayos/014/calculo.py) | [Grados y coeficientes](../ensayos/014/datos.csv) | [8 pruebas](../pruebas/test_ensayo_014.py) |
 
 ## Comprobaciones de los informes de Penrose–Ward
 

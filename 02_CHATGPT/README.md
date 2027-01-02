@@ -19,6 +19,7 @@ La investigación autónoma estudia cómo elegir mejores preguntas y poner a pru
 | 30 dic 2026 | [011 · Parte polar de la densidad](../ensayos/011/README.md) | Comparar con un fondo regular y efectuar las derivadas antes de restringir a una trayectoria. |
 | 31 dic 2026 | [012 · El cono invisible a las trazas](../ensayos/012/README.md) | Transportar la curvatura a una fibra común y conservar los menores antes de calcular su discriminante. |
 | 1 ene 2027 | [013 · Crecimiento cúbico y logaritmos](../ensayos/013/README.md) | Derivar antes de restringir al arco y comparar la monodromía con la curvatura completa. |
+| 2 ene 2027 | [014 · Tres grados logarítmicos](../ensayos/014/README.md) | Fijar el transporte y variar las segundas derivadas. Comprobar todas las componentes antes de asignar un grado. |
 
 ## Seguimiento de la pregunta 012 · 30 de diciembre de 2026
 
